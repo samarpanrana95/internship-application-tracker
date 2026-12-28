@@ -1,0 +1,13 @@
+# Sample application
+# application = {
+#     'id' : 1,
+#     'company' : 'Apple',
+#     'position' : 'Internship',
+#     'job_link' : 'https://www.apple.com/',
+#     'date_applied' : '2026-12-28',
+#     'required_skills' : ['Python', 'SQL'],
+#     'status' : 'Applied',
+#     'notes' : 'Remote position'
+# }
+
+# application_2 = {'company' : 'Google', 'position' : 'Internship', 'job_link' : 'https://www.google.com/', 'date_applied' : '2026-12-28', 'required_skills' : ['Python'], 'status' : 'Rejected', 'notes' : 'On site job'}

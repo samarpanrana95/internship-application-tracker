@@ -1,0 +1,3 @@
+def print_help():
+    print('\nNotes for entry:\n')
+    print('1.For required skills, store them in a list separated by commas.\n\n2.For status, use the following: \n\tInterested\n\tApplied\n\tAssessment\n\tInterview\n\tOffer\n\tRejected\n\tWithdrawn\n\n3.For notes, they can be left empty if not needed.\n\n4.For commands, use \'add\', \'filter\', \'update\', \'delete\',\'display\',\'search\',\'quit/exit\'.\n')
